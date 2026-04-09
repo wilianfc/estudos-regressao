@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"import sklearn; print\\('sklearn ok', sklearn.__version__\\)\")",
+      "Bash(python demo1_overfitting_seno.py)"
+    ]
+  }
+}
